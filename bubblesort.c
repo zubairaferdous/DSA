@@ -3,7 +3,7 @@
 int bubblesort(int A[], int n){
     int swapped = 0;
     int temp;
-    if(n == 1){
+    if(n == 1 || n == 0){
         return -1;
     }
     for(int j = 0; j < n-1; j++){
@@ -14,6 +14,9 @@ int bubblesort(int A[], int n){
          swapped = 1;
     }
     }
+ if(swapped == 0){
+  return -1;
+ }
     bubblesort(A, n-1);
     return 1;
 }
@@ -24,11 +27,7 @@ int bubblesort(int A[], int n){
     bubblesort(A, n);
      printf("The sorted array is:");
     for(int j = 0; j <n; j++){
-        
-    
         printf("%d ", A[j]);
-        
-    
 }
     return 0;
   }
